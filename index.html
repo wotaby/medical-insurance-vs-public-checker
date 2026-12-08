@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>民間医療保険 vs 公的保障＆新NISA 防衛チェッカー</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>民間医療保険・貯蓄型保険 vs 公的保障＆新NISA 過剰加入チェッカー</h1>
+<div><button data-preset="newbie">新社会人</button><button data-preset="kenpo">大企業健保</button><button data-preset="free">フリーランス(国保)</button><button data-preset="dual">子育て共働き</button></div>
+<label>年収（万円）<input id="incomeMan" type="number" value="350" min="0"></label>
+<label>健康保険<select id="health"><option value="kyokai">協会けんぽ</option><option value="kenpo">健保組合・共済</option><option value="kokuho">国民健康保険</option></select></label>
+<label><input id="hasFuka" type="checkbox"> 付加給付あり（健保組合）</label>
+<label>付加給付の上限（円・手入力可）<span class="tag">参考目安（2026年12月時点）</span><input id="fukaCap" type="number" value="25000"></label>
+<label><input id="nonTaxable" type="checkbox"> 住民税非課税世帯</label>
+<label>手元の預貯金（万円）<input id="savingsMan" type="number" value="100" min="0"></label>
+<label>保険タイプ<select id="type"><option value="term">医療保険（掛け捨て）</option><option value="savings">貯蓄型・終身・外貨建て</option><option value="none">未加入</option></select></label>
+<label>月額保険料（円）<input id="premium" type="number" value="3000" min="0"></label>
+<label>入院日額（円）<input id="dailyBenefit" type="number" value="5000" min="0"></label>
+<label>比較年数<select id="years"><option>10</option><option selected>20</option><option>30</option></select></label>
+<label>新NISA想定年利（%）<span class="tag">参考目安（2026年12月時点）・運用成果は保証されません</span><input id="rate" type="number" value="4" step="0.1"></label>
+<label>想定総医療費（円／1か月）<input id="totalMedical" type="number" value="1000000"></label>
+<label><input id="under23" type="checkbox"> 23歳未満の扶養親族あり（令和8・9年分特例）</label>
+<label>所得税率（%）<input id="incomeTaxRatePct" type="number" value="5"></label>
+<div id="result" aria-live="polite"></div>
+<button id="copy">確認チェックリストをコピー</button>
+<p class="disc">※本ツールは概算シミュレーションであり、保険・税務・医療の相談に代わるものではありません。付加給付・保険料・利回り等は参考目安で、実際は各健保組合・保険会社・国税庁・厚生労働省の最新情報をご確認ください。</p>
+</body><script src="app.js"></script></html>
